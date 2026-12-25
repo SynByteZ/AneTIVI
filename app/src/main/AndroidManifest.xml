@@ -1,0 +1,12 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <uses-permission android:name="android.permission.INTERNET"/>
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+  <application android:appCategory="video" android:roundIcon="@drawable/icon" android:label="AneTIVI" android:icon="@drawable/icon" android:theme="@style/AppTheme" android:usesCleartextTraffic="false" android:allowBackup="false">
+    <activity android:name=".PlayerActivity" android:configChanges="orientation|screenSize|keyboardHidden" android:exported="false"/>
+    <activity android:name=".MainActivity" android:theme="@style/LaunchTheme" android:configChanges="orientation|screenSize|keyboardHidden" android:exported="true">
+      <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+      <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.APP_VIDEO"/></intent-filter>
+    </activity>
+  </application>
+</manifest>

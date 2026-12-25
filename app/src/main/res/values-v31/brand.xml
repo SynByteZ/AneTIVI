@@ -1,0 +1,1 @@
+<resources><style name="LaunchTheme" parent="AppTheme"><item name="android:windowSplashScreenBackground">@color/midnight</item><item name="android:windowSplashScreenAnimatedIcon">@drawable/icon</item><item name="android:windowBackground">@color/midnight</item></style></resources>

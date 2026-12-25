@@ -1,0 +1,22 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'app.anipek'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'app.anipek'
+        minSdk 26
+        targetSdk 34
+        versionCode 17
+        versionName '1.1'
+    }
+    androidResources { noCompress += ['mp4'] }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+dependencies {
+    implementation 'org.jsoup:jsoup:1.17.2'
+    implementation 'androidx.media3:media3-exoplayer:1.4.1'
+    implementation 'androidx.media3:media3-exoplayer-hls:1.4.1'
+}

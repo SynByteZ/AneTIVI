@@ -1,0 +1,1 @@
+<resources><color name="midnight">#08090D</color><style name="LaunchTheme" parent="AppTheme"><item name="android:windowBackground">@drawable/launch</item></style></resources>
